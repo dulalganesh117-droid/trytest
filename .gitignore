@@ -1,0 +1,3 @@
+Tutorial/config.php
+Tutorial/uploads/*
+!Tutorial/uploads./gitkeep
